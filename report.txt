@@ -1,0 +1,32 @@
+MODULE 02: LINUX, SECURITY TOOLS & RECONNAISSANCE
+
+1. LINUX FUNDAMENTALS
+Commands practiced:
+pwd, ls, whoami, uname, df, free, chmod, id, groups, ps.
+
+2. RECONNAISSANCE
+Tools used:
+WHOIS, NSLOOKUP, DIG.
+Target: example.com
+
+3. NMAP
+Commands:
+nmap 127.0.0.1
+nmap -sV 127.0.0.1
+
+4. WIRESHARK
+Captured and observed ICMP packets using the loopback interface.
+
+5. BURP SUITE
+Opened example.com using Burp's built-in browser and observed HTTP requests.
+
+6. OWASP ZAP
+Used ZAP to explore the local practice application.
+Target: http://127.0.0.1:3000
+
+7. CONTROLLED LAB
+Used OWASP Juice Shop as a local practice target.
+
+CONCLUSION
+Completed basic practice with Linux commands,
+reconnaissance and cybersecurity tools.
